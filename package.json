@@ -1,11 +1,11 @@
 {
   "name": "back_namo_gange",
   "version": "1.0.0",
+  "type": "module",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "nodemon server.js",
-    "type": "module"
+    "dev": "nodemon server.js"
   },
   "keywords": [],
   "author": "",

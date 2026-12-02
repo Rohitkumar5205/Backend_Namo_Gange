@@ -1,2 +1,14 @@
-node_modules
+# Installed dependencies
+node_modules/
+
+# Local configuration and credentials
 .env*
+!.env.example
+
+# Runtime logs
+logs/
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
